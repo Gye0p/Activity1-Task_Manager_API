@@ -9,3 +9,7 @@
 
 controllers:
     resource: routing.controllers
+
+api_doc:
+    path: /api_documentation
+    controller: api_platform.action.documentation
